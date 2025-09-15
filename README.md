@@ -48,10 +48,11 @@ Midair Ship เป็นเกมแนว Space Shooter ที่ควบค�
 - สามารถปรับขนาดหน้าจอได้
 
 ## เครดิต
-- ผู้พัฒนา: MT TRU
-- เอฟเฟกต์เสียง: [Attribution]
-- เพลงประกอบ: [Attribution]
-- กราฟิก: [Attribution]
+- ผู้พัฒนา: Multimedia Technology, Thepsatri Rajabhat University
+- เอฟเฟกต์เสียง: https://pixabay.com/users/edr-1177074/
+- เพลงประกอบ: https://pixabay.com/users/xtremefreddy
+- กราฟิก: Wanchat Pookhuntod
+
 
 ## การอัปเดต
 - เพิ่มระบบพาร์ติเคิลพื้นหลัง
